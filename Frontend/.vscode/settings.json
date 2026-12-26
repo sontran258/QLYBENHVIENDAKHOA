@@ -1,0 +1,12 @@
+{
+  "liveServer.settings.root": "/dist",
+  "liveServer.settings.host": "127.0.0.1",
+  "liveServer.settings.port": 5500,
+  "liveServer.settings.useLocalIp": false,
+  "liveServer.settings.NoBrowser": false,
+  "liveServer.settings.proxy": {
+    "enable": false,
+    "baseUri": "/",
+    "proxyUri": "http://127.0.0.1:80"
+  }
+}

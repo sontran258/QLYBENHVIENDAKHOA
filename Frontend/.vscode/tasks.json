@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Cập nhật giao diện Live Server",
+      "type": "shell",
+      "command": "npm run build",
+      "windows": { "command": "npm.cmd run build" },
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Chạy giao diện bệnh viện",
+      "type": "shell",
+      "command": "npm run dev",
+      "windows": {
+        "command": "npm.cmd run dev"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Cài thư viện giao diện",
+      "type": "shell",
+      "command": "npm ci",
+      "windows": {
+        "command": "npm.cmd ci"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
